@@ -33,7 +33,6 @@ const technologyCategories = [
       { name: "JavaScript", fontAwesomeIcon: "fab fa-js" },
       { name: "HTML5", fontAwesomeIcon: "fab fa-html5" },
       { name: "CSS3", fontAwesomeIcon: "fab fa-css3-alt" },
-      { name: "Tailwind CSS", fontAwesomeIcon: "fas fa-wind" },
     ],
   },
   {
