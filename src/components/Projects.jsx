@@ -160,19 +160,6 @@ function Projects() {
                   <FeatureList translationKeys={petSystemFeatures} t={t} />
                 </div>
               </div>
-
-              <div className="project-actions">
-                <a
-                  href="https://github.com/NatanLuz/Petshopsystemv2"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-cta-secondary project-github-btn"
-                  aria-label={t('projects.actions.repository.aria')}
-                >
-                  <i className="fab fa-github me-2" aria-hidden="true" />
-                  {t('projects.actions.repository')}
-                </a>
-              </div>
             </div>
           </article>
 
