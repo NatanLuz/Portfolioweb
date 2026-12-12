@@ -28,12 +28,7 @@ function TechnologyItem({ icon, fontAwesomeIcon, name, alt, delay }) {
 const technologyCategories = [
   {
     key: "frontend",
-    items: [
-      { name: "React", icon: reactIcon },
-      { name: "JavaScript", fontAwesomeIcon: "fab fa-js" },
-      { name: "HTML5", fontAwesomeIcon: "fab fa-html5" },
-      { name: "CSS3", fontAwesomeIcon: "fab fa-css3-alt" },
-    ],
+    items: [{ name: "React", icon: reactIcon }],
   },
   {
     key: "backend",
