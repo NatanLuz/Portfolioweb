@@ -1,9 +1,7 @@
 import apiIcon from "../../img/api.svg";
-import dockerIcon from "../../img/docker.svg";
 import gitIcon from "../../img/git2.svg";
 import githubIcon from "../../img/githubazul.svg";
 import laravelIcon from "../../img/laravel.svg";
-import linuxIcon from "../../img/linux.svg";
 import mysqlIcon from "../../img/mysql.svg";
 import phpIcon from "../../img/php.svg";
 import reactIcon from "../../img/react.svg";
@@ -50,10 +48,7 @@ const technologyCategories = [
     items: [
       { name: "Git", icon: gitIcon },
       { name: "GitHub", icon: githubIcon },
-      { name: "Docker", icon: dockerIcon },
-      { name: "Composer", fontAwesomeIcon: "fas fa-box-open" },
       { name: "Postman", fontAwesomeIcon: "fas fa-paper-plane" },
-      { name: "Linux", icon: linuxIcon },
     ],
   },
   {
@@ -86,7 +81,7 @@ function Technologies() {
               {descriptionKey && (
                 <p className="tech-category-context">{t(descriptionKey)}</p>
               )}
-              <div className="tech-grid">
+              <div className={key === "ai" ? "tech-grid" : "tech-grid tech-grid-uniform"}>
                 {items.map((technology) => (
                   <TechnologyItem
                     key={technology.name}

@@ -2,7 +2,7 @@ export const translations = {
   pt: {
     "meta.title": "Natan Da Luz | Desenvolvedor de Software Full Stack",
     "meta.description":
-      "Portfólio de Natan Da Luz, Desenvolvedor de Software Full Stack com experiência em PHP, Laravel, React, MySQL, APIs REST, Docker e engenharia de software com agentes de IA.",
+      "Portfólio de Natan Da Luz, Desenvolvedor de Software Full Stack com experiência em PHP, Laravel, React, MySQL, APIs REST e engenharia de software com agentes de IA.",
 
     "header.menu.aria": "Alternar navegação",
     "header.languageSelector.aria": "Selecionar idioma",
@@ -18,7 +18,7 @@ export const translations = {
 
     "hero.title": "Natan Da Luz",
     "hero.role": "Desenvolvedor de Software Fullstack",
-    "hero.stack": "PHP • Laravel • React • MySQL • APIs REST • Docker",
+    "hero.stack": "PHP • Laravel • React • MySQL • APIs REST",
     "hero.intro":
       "Desenvolvo aplicações web e soluções de software, atuando do frontend ao backend, com experiência em projetos reais, integração de sistemas e práticas de engenharia de software com agentes de IA.",
     "hero.cta.cv": "Currículo",
@@ -30,7 +30,7 @@ export const translations = {
 
     "about.title": "Sobre Mim",
     "about.intro":
-      "Sou Desenvolvedor de Software Full Stack, com experiência prática na construção de aplicações web, APIs REST e soluções orientadas a regras de negócio.\n\nAtuo com PHP, Laravel, React, JavaScript, MySQL e Docker, desenvolvendo interfaces, funcionalidades backend, integrações, autenticação e soluções que conectam frontend e backend.\n\nMinha trajetória inclui projetos para clientes reais, aplicações autorais e desenvolvimento colaborativo de software, com experiência em levantamento de requisitos, modelagem de dados, implementação, testes e manutenção.\n\nTambém possuo experiência profissional em operação e monitoramento de sistemas em produção, suporte técnico, troubleshooting e resolução de incidentes, incluindo atividades relacionadas a hardware, software e conectividade.\n\nUtilizo agentes de inteligência artificial, como Claude Code e OpenAI Codex, em processos de engenharia de software, com direcionamento técnico, revisão de implementações e validação dos resultados.\n\nSou Técnico em Informática para Internet e graduando em Sistemas de Informação pela UNESC.",
+      "Sou Desenvolvedor de Software Full Stack, com experiência prática na construção de aplicações web, APIs REST e soluções orientadas a regras de negócio.\n\nAtuo com PHP, Laravel, React, JavaScript, MySQL, desenvolvendo interfaces, funcionalidades backend, integrações, autenticação e soluções que conectam frontend e backend.\n\nMinha trajetória inclui projetos para clientes reais, aplicações autorais e desenvolvimento colaborativo de software, com experiência em levantamento de requisitos, modelagem de dados, implementação, testes e manutenção.\n\nTambém possuo experiência profissional em operação e monitoramento de sistemas em produção, suporte técnico, troubleshooting e resolução de incidentes, incluindo atividades relacionadas a hardware, software e conectividade.\n\nUtilizo agentes de inteligência artificial, como Claude Code e OpenAI Codex, em processos de engenharia de software, com direcionamento técnico, revisão de implementações e validação dos resultados.\n\nSou Técnico em Informática para Internet e graduando em Sistemas de Informação pela UNESC.",
     "about.languages.title": "Idiomas",
     "about.languages.english": "Inglês",
     "about.languages.englishLevel": "Avançado (C1)",
@@ -181,7 +181,7 @@ export const translations = {
   en: {
     "meta.title": "Natan Da Luz | Full Stack Software Developer",
     "meta.description":
-      "Portfolio of Natan Da Luz, a Full Stack Software Developer with experience in PHP, Laravel, React, MySQL, REST APIs, Docker, and software engineering with AI agents.",
+      "Portfolio of Natan Da Luz, a Full Stack Software Developer with experience in PHP, Laravel, React, MySQL, REST APIs and software engineering with AI agents.",
 
     "header.menu.aria": "Toggle navigation",
     "header.languageSelector.aria": "Select language",
@@ -197,7 +197,7 @@ export const translations = {
 
     "hero.title": "Natan Da Luz",
     "hero.role": "Fullstack Software Developer",
-    "hero.stack": "PHP • Laravel • React • MySQL • REST APIs • Docker",
+    "hero.stack": "PHP • Laravel • React • MySQL • REST APIs",
     "hero.intro":
       "I develop web applications and software solutions, working across frontend and backend, with experience in real-world projects, systems integration, and software engineering practices using AI agents.",
     "hero.cta.cv": "CV",
@@ -209,7 +209,7 @@ export const translations = {
 
     "about.title": "About Me",
     "about.intro":
-      "I am a Full Stack Software Developer with hands-on experience building web applications, REST APIs, and software solutions driven by business rules.\n\nI work with PHP, Laravel, React, JavaScript, MySQL, and Docker, developing interfaces, backend features, integrations, authentication, and solutions that connect frontend and backend.\n\nMy background includes projects for real clients, personal applications, and collaborative software development, with experience in requirements gathering, data modeling, implementation, testing, and maintenance.\n\nI also have professional experience operating and monitoring production systems, providing technical support, troubleshooting, and resolving incidents involving hardware, software, and connectivity.\n\nI use AI agents such as Claude Code and OpenAI Codex in software engineering workflows, providing technical direction, reviewing implementations, and validating results.\n\nI hold a technical qualification in Web Development and am pursuing a degree in Information Systems at UNESC.",
+      "I am a Full Stack Software Developer with hands-on experience building web applications, REST APIs, and software solutions driven by business rules.\n\nI work with PHP, Laravel, React, JavaScript, and MySQL, developing interfaces, backend features, integrations, authentication, and solutions that connect frontend and backend.\n\nMy background includes projects for real clients, personal applications, and collaborative software development, with experience in requirements gathering, data modeling, implementation, testing, and maintenance.\n\nI also have professional experience operating and monitoring production systems, providing technical support, troubleshooting, and resolving incidents involving hardware, software, and connectivity.\n\nI use AI agents such as Claude Code and OpenAI Codex in software engineering workflows, providing technical direction, reviewing implementations, and validating results.\n\nI hold a technical qualification in Web Development and am pursuing a degree in Information Systems at UNESC.",
     "about.languages.title": "Languages",
     "about.languages.english": "English",
     "about.languages.englishLevel": "Advanced (C1)",
@@ -359,7 +359,7 @@ export const translations = {
   fr: {
     "meta.title": "Natan Da Luz | Développeur logiciel Full Stack",
     "meta.description":
-      "Portfolio de Natan Da Luz, développeur logiciel Full Stack avec une expérience en PHP, Laravel, React, MySQL, API REST, Docker et génie logiciel avec des agents d’IA.",
+      "Portfolio de Natan Da Luz, développeur logiciel Full Stack avec une expérience en PHP, Laravel, React, MySQL, API REST et génie logiciel avec des agents d’IA.",
 
     "header.menu.aria": "Afficher ou masquer la navigation",
     "header.languageSelector.aria": "Sélectionner la langue",
@@ -375,7 +375,7 @@ export const translations = {
 
     "hero.title": "Natan Da Luz",
     "hero.role": "Développeur logiciel Fullstack",
-    "hero.stack": "PHP • Laravel • React • MySQL • API REST • Docker",
+    "hero.stack": "PHP • Laravel • React • MySQL • API REST",
     "hero.intro":
       "Je développe des applications web et des solutions logicielles, du frontend au backend, avec une expérience de projets réels, de l’intégration de systèmes et des pratiques de génie logiciel avec des agents d’IA.",
     "hero.cta.cv": "CV",
@@ -387,7 +387,7 @@ export const translations = {
 
     "about.title": "À Propos de Moi",
     "about.intro":
-      "Je suis développeur logiciel Full Stack, avec une expérience pratique dans la création d’applications web, d’API REST et de solutions répondant aux règles métier.\n\nJe travaille avec PHP, Laravel, React, JavaScript, MySQL et Docker pour développer des interfaces, des fonctionnalités backend, des intégrations, des mécanismes d’authentification et des solutions reliant le frontend au backend.\n\nMon parcours comprend des projets pour des clients réels, des applications personnelles et du développement logiciel collaboratif, avec une expérience en recueil des besoins, modélisation des données, implémentation, tests et maintenance.\n\nJe possède également une expérience professionnelle dans l’exploitation et la surveillance de systèmes en production, l’assistance technique, le diagnostic et la résolution d’incidents liés au matériel, aux logiciels et à la connectivité.\n\nJ’utilise des agents d’intelligence artificielle, comme Claude Code et OpenAI Codex, dans les processus de génie logiciel, en assurant l’orientation technique, la revue des implémentations et la validation des résultats.\n\nJe suis titulaire d’un diplôme technique en informatique pour le développement web et je poursuis des études en systèmes d’information à l’UNESC.",
+      "Je suis développeur logiciel Full Stack, avec une expérience pratique dans la création d’applications web, d’API REST et de solutions répondant aux règles métier.\n\nJe travaille avec PHP, Laravel, React, JavaScript, et MySQL pour développer des interfaces, des fonctionnalités backend, des intégrations, des mécanismes d’authentification et des solutions reliant le frontend au backend.\n\nMon parcours comprend des projets pour des clients réels, des applications personnelles et du développement logiciel collaboratif, avec une expérience en recueil des besoins, modélisation des données, implémentation, tests et maintenance.\n\nJe possède également une expérience professionnelle dans l’exploitation et la surveillance de systèmes en production, l’assistance technique, le diagnostic et la résolution d’incidents liés au matériel, aux logiciels et à la connectivité.\n\nJ’utilise des agents d’intelligence artificielle, comme Claude Code et OpenAI Codex, dans les processus de génie logiciel, en assurant l’orientation technique, la revue des implémentations et la validation des résultats.\n\nJe suis titulaire d’un diplôme technique en informatique pour le développement web et je poursuis des études en systèmes d’information à l’UNESC.",
     "about.languages.title": "Langues",
     "about.languages.english": "Anglais",
     "about.languages.englishLevel": "Avancé (C1)",

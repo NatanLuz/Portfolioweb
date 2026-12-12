@@ -206,7 +206,6 @@ function Projects() {
                       'Tailwind CSS',
                       'MySQL',
                       'Alpine.js',
-                      'Docker',
                       'Chart.js',
                       'Vite',
                     ]}

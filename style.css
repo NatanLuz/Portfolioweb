@@ -1874,9 +1874,8 @@ p {
   place-items: stretch;
 }
 
-#tecnologias .database-grid,
-#tecnologias .frontend-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+#tecnologias .tech-grid-uniform {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 #tecnologias .tech-item {
@@ -1946,9 +1945,8 @@ p {
   font-weight: 700;
 }
 
-@media (min-width: 769px) and (max-width: 991.98px) {
-  #tecnologias .backend-grid,
-  #tecnologias .tools-grid {
+@media (max-width: 991.98px) {
+  #tecnologias .tech-grid-uniform {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1973,9 +1971,7 @@ p {
     padding: 0.9rem 1rem;
   }
 
-  #tecnologias .tech-grid,
-  #tecnologias .database-grid,
-  #tecnologias .frontend-grid {
+  #tecnologias .tech-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
