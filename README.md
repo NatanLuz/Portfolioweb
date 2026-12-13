@@ -1,4 +1,8 @@
-# My Portfolio
+# Natan Da Luz | Developer Portfolio
+
+A multilingual portfolio that brings my work samples, freelance experience, and contact details into one place. Each project card gives readers a way to see what I built, from a finance dashboard to a real clinic workflow.
+
+[Open the live portfolio](https://portfolionatan.vercel.app/) · [See featured projects](#featured-projects) · [Run locally](#how-to-run-locally)
 
 ## Technologies
 
@@ -70,10 +74,9 @@ main.jsx
 
 ## Featured projects
 
-- **Meu Saldo Certo:** financial system developed with Laravel to manage income, expenses, categories, and balances for authenticated users;
-
-- **PetSystem:** management system for pet shops, organizing appointments, clients, pets, and services;
-- **CorteAzul:** responsive institutional website created to strengthen its digital presence and make it easier for clients to get in touch.
+- [**Meu Saldo Certo**](https://github.com/NatanLuz/meu-saldo-certo): track income, expenses, and monthly spending limits, then export the same transactions shown by the history filters.
+- [**PetSystem V3**](https://github.com/NatanLuz/Petsystemv3): manage appointments and visits for a pet shop and clinic, keeping clinical notes and financial information scoped by role.
+- [**Corte Azul T.E.A.**](https://projeto-corte-azul-tea.vercel.app/): help families learn about services and start contact with the professional through a guided WhatsApp flow.
 
 ## How to run locally
 
@@ -82,7 +85,7 @@ Node.js and npm must be installed.
 ```bash
 git clone https://github.com/NatanLuz/Portfolioweb.git
 cd Portfolioweb
-npm install
+npm ci
 npm run dev
 ```
 
