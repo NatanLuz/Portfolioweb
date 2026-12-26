@@ -97,7 +97,7 @@ function Page() {
       </nav>
       <header>
         <h1>Natan da Luz</h1>
-        <p>{t("hero.role").replace(/fullstack/i, "Full Stack")}</p>
+        <p>{t("hero.role")}</p>
         <small>{t("hero.stack")}</small>
         <div className="social">
           <a href={github}>

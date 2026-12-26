@@ -1,8 +1,8 @@
 export const translations = {
   pt: {
-    "meta.title": "Natan Da Luz | Desenvolvedor de Software Full Stack",
+    "meta.title": "Natan Da Luz | Desenvolvedor Fullstack",
     "meta.description":
-      "Portfólio de Natan Da Luz, Desenvolvedor de Software Full Stack com experiência em PHP, Laravel, React, MySQL, APIs REST e engenharia de software com agentes de IA.",
+      "Portfólio de Natan Da Luz, Desenvolvedor Fullstack com experiência em PHP, Laravel, React, MySQL, APIs REST e engenharia de software com agentes de IA.",
 
     "header.menu.aria": "Alternar navegação",
     "header.languageSelector.aria": "Selecionar idioma",
@@ -17,7 +17,7 @@ export const translations = {
     "nav.contact": "Contato",
 
     "hero.title": "Natan Da Luz",
-    "hero.role": "Desenvolvedor de Software Fullstack",
+    "hero.role": "Desenvolvedor Fullstack",
     "hero.stack": "PHP • Laravel • Python • React • MySQL • APIs REST",
     "hero.intro":
       "Desenvolvo aplicações web e soluções de software, atuando do frontend ao backend, com experiência em projetos reais, integração de sistemas e práticas de engenharia de software com agentes de IA.",
@@ -30,7 +30,7 @@ export const translations = {
 
     "about.title": "Sobre Mim",
     "about.intro":
-      "Sou Desenvolvedor de Software Full Stack, com experiência prática na construção de aplicações web, APIs REST e soluções orientadas a regras de negócio.\n\nAtuo com PHP, Laravel, React, JavaScript, MySQL, desenvolvendo interfaces, funcionalidades backend, integrações, autenticação e soluções que conectam frontend e backend.\n\nMinha trajetória inclui projetos para clientes reais, aplicações autorais e desenvolvimento colaborativo de software, com experiência em levantamento de requisitos, modelagem de dados, implementação, testes e manutenção.\n\nTambém possuo experiência profissional em operação e monitoramento de sistemas em produção, suporte técnico, troubleshooting e resolução de incidentes, incluindo atividades relacionadas a hardware, software e conectividade.\n\nUtilizo agentes de inteligência artificial, como Claude Code e OpenAI Codex, em processos de engenharia de software, com direcionamento técnico, revisão de implementações e validação dos resultados.\n\nSou Técnico em Informática para Internet e graduando em Sistemas de Informação pela UNESC.",
+      "Sou Desenvolvedor Fullstack, com experiência prática na construção de aplicações web, APIs REST e soluções orientadas a regras de negócio.\n\nAtuo com PHP, Laravel, React, JavaScript, MySQL, desenvolvendo interfaces, funcionalidades backend, integrações, autenticação e soluções que conectam frontend e backend.\n\nMinha trajetória inclui projetos para clientes reais, aplicações autorais e desenvolvimento colaborativo de software, com experiência em levantamento de requisitos, modelagem de dados, implementação, testes e manutenção.\n\nTambém possuo experiência profissional em operação e monitoramento de sistemas em produção, suporte técnico, troubleshooting e resolução de incidentes, incluindo atividades relacionadas a hardware, software e conectividade.\n\nUtilizo agentes de inteligência artificial, como Claude Code e OpenAI Codex, em processos de engenharia de software, com direcionamento técnico, revisão de implementações e validação dos resultados.\n\nSou Técnico em Informática para Internet e graduando em Sistemas de Informação pela UNESC.",
     "about.languages.title": "Idiomas",
     "about.languages.english": "Inglês",
     "about.languages.englishLevel": "Avançado (C1)",
@@ -41,7 +41,7 @@ export const translations = {
     "experience.professional.title": "Experiência Profissional",
     "experience.technologies": "Tecnologias",
     "experience.professional.barbex.organization": "Barbex SaaS",
-    "experience.professional.barbex.role": "Desenvolvedor Full Stack",
+    "experience.professional.barbex.role": "Desenvolvedor Fullstack",
     "experience.professional.barbex.modality": "Projeto colaborativo",
     "experience.professional.barbex.description":
       "Participação no desenvolvimento colaborativo de uma plataforma SaaS voltada à gestão de barbearias, com atuação no frontend e backend de aplicações web.",
@@ -91,7 +91,7 @@ export const translations = {
     "technologies.frontend.description":
       "Interfaces modernas e consumo de APIs",
     "technologies.tools": "Ferramentas e Desenvolvimento",
-    "technologies.ai": "IA generativa",
+    "technologies.ai": "IA",
     "technologies.ai.description":
       "Uso profissional de agentes de IA e LLMs no processo de engenharia de software.",
     "technologies.tools.description":
@@ -157,8 +157,6 @@ export const translations = {
 
     "contact.title": "Contato",
     "contact.subtitle": "Vamos conversar?",
-    "contact.description":
-      "Estou disponível para oportunidades e conversas sobre desenvolvimento de software.",
     "contact.email.label": "E-mail",
     "contact.email.copy": "Copiar e-mail",
     "contact.email.copied": "E-mail copiado!",
@@ -170,9 +168,9 @@ export const translations = {
   },
 
   en: {
-    "meta.title": "Natan Da Luz | Full Stack Software Developer",
+    "meta.title": "Natan Da Luz | Fullstack Developer",
     "meta.description":
-      "Portfolio of Natan Da Luz, a Full Stack Software Developer with experience in PHP, Laravel, React, MySQL, REST APIs and software engineering with AI agents.",
+      "Portfolio of Natan Da Luz, a Fullstack Developer with experience in PHP, Laravel, React, MySQL, REST APIs and software engineering with AI agents.",
 
     "header.menu.aria": "Toggle navigation",
     "header.languageSelector.aria": "Select language",
@@ -187,7 +185,7 @@ export const translations = {
     "nav.contact": "Contact",
 
     "hero.title": "Natan Da Luz",
-    "hero.role": "Fullstack Software Developer",
+    "hero.role": "Fullstack Developer",
     "hero.stack": "PHP • Laravel • Python • React • MySQL • REST APIs",
     "hero.intro":
       "I develop web applications and software solutions, working across frontend and backend, with experience in real-world projects, systems integration, and software engineering practices using AI agents.",
@@ -200,7 +198,7 @@ export const translations = {
 
     "about.title": "About Me",
     "about.intro":
-      "I am a Full Stack Software Developer with hands-on experience building web applications, REST APIs, and software solutions driven by business rules.\n\nI work with PHP, Laravel, React, JavaScript, and MySQL, developing interfaces, backend features, integrations, authentication, and solutions that connect frontend and backend.\n\nMy background includes projects for real clients, personal applications, and collaborative software development, with experience in requirements gathering, data modeling, implementation, testing, and maintenance.\n\nI also have professional experience operating and monitoring production systems, providing technical support, troubleshooting, and resolving incidents involving hardware, software, and connectivity.\n\nI use AI agents such as Claude Code and OpenAI Codex in software engineering workflows, providing technical direction, reviewing implementations, and validating results.\n\nI hold a technical qualification in Web Development and am pursuing a degree in Information Systems at UNESC.",
+      "I am a Fullstack Developer with hands-on experience building web applications, REST APIs, and software solutions driven by business rules.\n\nI work with PHP, Laravel, React, JavaScript, and MySQL, developing interfaces, backend features, integrations, authentication, and solutions that connect frontend and backend.\n\nMy background includes projects for real clients, personal applications, and collaborative software development, with experience in requirements gathering, data modeling, implementation, testing, and maintenance.\n\nI also have professional experience operating and monitoring production systems, providing technical support, troubleshooting, and resolving incidents involving hardware, software, and connectivity.\n\nI use AI agents such as Claude Code and OpenAI Codex in software engineering workflows, providing technical direction, reviewing implementations, and validating results.\n\nI hold a technical qualification in Web Development and am pursuing a degree in Information Systems at UNESC.",
     "about.languages.title": "Languages",
     "about.languages.english": "English",
     "about.languages.englishLevel": "Advanced (C1)",
@@ -211,7 +209,7 @@ export const translations = {
     "experience.professional.title": "Professional Experience",
     "experience.technologies": "Technologies",
     "experience.professional.barbex.organization": "Barbex SaaS",
-    "experience.professional.barbex.role": "Full Stack Developer",
+    "experience.professional.barbex.role": "Fullstack Developer",
     "experience.professional.barbex.modality": "Collaborative project",
     "experience.professional.barbex.description":
       "Participation in the collaborative development of a SaaS platform for barbershop management, contributing to the frontend and backend of web applications.",
@@ -326,8 +324,6 @@ export const translations = {
 
     "contact.title": "Contact",
     "contact.subtitle": "Let's talk?",
-    "contact.description":
-      "I am available for opportunities and conversations about software development.",
     "contact.email.label": "Email",
     "contact.email.copy": "Copy email",
     "contact.email.copied": "Email copied!",
@@ -497,8 +493,6 @@ export const translations = {
 
     "contact.title": "Contact",
     "contact.subtitle": "Échangeons !",
-    "contact.description":
-      "Je suis disponible pour des opportunités et des échanges autour du développement logiciel.",
     "contact.email.label": "E-mail",
     "contact.email.copy": "Copier l'e-mail",
     "contact.email.copied": "E-mail copié !",

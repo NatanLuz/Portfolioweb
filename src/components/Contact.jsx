@@ -44,10 +44,6 @@ function Contact() {
               </h2>
 
               <p className="contact-subtitle">{t('contact.subtitle')}</p>
-              <p className="contact-description">
-                {t('contact.description')}
-              </p>
-
               <div className="contact-options">
                 <article className="contact-method">
                   <i
