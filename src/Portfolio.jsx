@@ -176,11 +176,11 @@ function Page() {
       <section id="tecnologias">
         <h2>{t("nav.technologies")}</h2>
         {Object.entries({
-          backend: "PHP · Laravel · APIs REST · Python",
+          backend: "PHP · Laravel · Python · APIs REST",
           frontend: "React",
           databases: "MySQL · SQLite",
           tools: "Git · GitHub · Postman",
-          ai: "Claude Code · OpenAI Codex",
+          ai: "LLMs · AI Agents · Claude Code · OpenAI Codex",
         }).map(([k, v]) => (
           <div className="rowTech" key={k}>
             <strong>{t("technologies." + k)}</strong>
@@ -202,7 +202,7 @@ function Page() {
       </section>
       <section id="trajetoria">
         <h2>{t("experience.title")}</h2>
-        {["freelance", "barbex", "confidence", "dufrio"].map((k) => {
+        {["freelance", "barbex", "dufrio"].map((k) => {
           const prefix = "experience.professional." + k + ".";
           return (
             <details key={k}>

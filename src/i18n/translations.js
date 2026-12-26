@@ -18,7 +18,7 @@ export const translations = {
 
     "hero.title": "Natan Da Luz",
     "hero.role": "Desenvolvedor de Software Fullstack",
-    "hero.stack": "PHP • Laravel • React • MySQL • APIs REST",
+    "hero.stack": "PHP • Laravel • Python • React • MySQL • APIs REST",
     "hero.intro":
       "Desenvolvo aplicações web e soluções de software, atuando do frontend ao backend, com experiência em projetos reais, integração de sistemas e práticas de engenharia de software com agentes de IA.",
     "hero.cta.cv": "Currículo",
@@ -49,15 +49,6 @@ export const translations = {
       "Atividades relacionadas à implementação de funcionalidades, integração entre interfaces e APIs REST, desenvolvimento de regras de negócio, versionamento de código com Git e GitHub e colaboração na evolução técnica da plataforma.",
     "experience.professional.barbex.skills":
       "PHP • Laravel • React • JavaScript/TypeScript • APIs REST • Git • GitHub",
-    "experience.professional.confidence.organization":
-      "Confidence Monitoramento 24 Horas",
-    "experience.professional.confidence.role": "Operador de Sistemas",
-    "experience.professional.confidence.description":
-      "Operação e monitoramento contínuo de sistemas corporativos em produção, acompanhando alarmes, câmeras, sensores, dispositivos e falhas de comunicação. Atendimento a clientes e usuários por telefone e WhatsApp, com suporte N1, diagnóstico inicial, troubleshooting, registro, acompanhamento e escalonamento de incidentes.",
-    "experience.professional.confidence.additionalDescription":
-      "Suporte básico a estações Windows: identificação de problemas de hardware, software e drivers, travamentos e lentidão; verificação e substituição de teclados, mouses e outros periféricos. Verificações de cabeamento de rede, telefonia e conectividade, com uso de aplicações corporativas e consultas MySQL para apoiar a análise de ocorrências.",
-    "experience.professional.confidence.skills":
-      "Monitoramento de sistemas • Suporte N1 • Troubleshooting • Gestão de incidentes • Windows • Conectividade • Consultas MySQL",
     "experience.professional.freelance.organization":
       "Desenvolvedor de Software Freelancer",
     "experience.professional.freelance.role": "Autônomo",
@@ -100,7 +91,7 @@ export const translations = {
     "technologies.frontend.description":
       "Interfaces modernas e consumo de APIs",
     "technologies.tools": "Ferramentas e Desenvolvimento",
-    "technologies.ai": "Agentes de IA e LLMs",
+    "technologies.ai": "IA generativa",
     "technologies.ai.description":
       "Uso profissional de agentes de IA e LLMs no processo de engenharia de software.",
     "technologies.tools.description":
@@ -197,7 +188,7 @@ export const translations = {
 
     "hero.title": "Natan Da Luz",
     "hero.role": "Fullstack Software Developer",
-    "hero.stack": "PHP • Laravel • React • MySQL • REST APIs",
+    "hero.stack": "PHP • Laravel • Python • React • MySQL • REST APIs",
     "hero.intro":
       "I develop web applications and software solutions, working across frontend and backend, with experience in real-world projects, systems integration, and software engineering practices using AI agents.",
     "hero.cta.cv": "CV",
@@ -228,15 +219,6 @@ export const translations = {
       "Work involving feature implementation, integration between interfaces and REST APIs, business logic development, code versioning with Git and GitHub, and collaboration on the platform’s technical evolution.",
     "experience.professional.barbex.skills":
       "PHP • Laravel • React • JavaScript/TypeScript • APIs REST • Git • GitHub",
-    "experience.professional.confidence.organization":
-      "Confidence Monitoramento 24 Horas",
-    "experience.professional.confidence.role": "Systems Operator",
-    "experience.professional.confidence.description":
-      "Operation and continuous monitoring of corporate production systems, tracking alarms, cameras, sensors, devices, and communication failures. Client and user assistance by phone and WhatsApp, including first-line support, initial diagnosis, troubleshooting, incident logging, follow-up, and escalation.",
-    "experience.professional.confidence.additionalDescription":
-      "Basic Windows workstation support: identifying hardware, software, and driver issues, freezes, and slowdowns; checking and replacing keyboards, mice, and other peripherals. Checks of network cabling, telephony, and connectivity, using corporate applications and MySQL queries to support incident analysis.",
-    "experience.professional.confidence.skills":
-      "Systems monitoring • First-line support • Troubleshooting • Incident management • Windows • Connectivity • MySQL queries",
     "experience.professional.freelance.organization":
       "Freelance Software Developer",
     "experience.professional.freelance.role": "Self-employed",
@@ -278,7 +260,7 @@ export const translations = {
     "technologies.frontend.description":
       "Modern interfaces and API consumption",
     "technologies.tools": "Tools and Development",
-    "technologies.ai": "AI Agents and LLMs",
+    "technologies.ai": "Generative AI",
     "technologies.ai.description":
       "Professional use of AI agents and LLMs in the software engineering process.",
     "technologies.tools.description":
@@ -375,7 +357,7 @@ export const translations = {
 
     "hero.title": "Natan Da Luz",
     "hero.role": "Développeur logiciel Fullstack",
-    "hero.stack": "PHP • Laravel • React • MySQL • API REST",
+    "hero.stack": "PHP • Laravel • Python • React • MySQL • API REST",
     "hero.intro":
       "Je développe des applications web et des solutions logicielles, du frontend au backend, avec une expérience de projets réels, de l’intégration de systèmes et des pratiques de génie logiciel avec des agents d’IA.",
     "hero.cta.cv": "CV",
@@ -406,15 +388,6 @@ export const translations = {
       "Activités liées à l’implémentation de fonctionnalités, à l’intégration entre les interfaces et les API REST, au développement de règles métier, au versionnement du code avec Git et GitHub et à la collaboration à l’évolution technique de la plateforme.",
     "experience.professional.barbex.skills":
       "PHP • Laravel • React • JavaScript/TypeScript • APIs REST • Git • GitHub",
-    "experience.professional.confidence.organization":
-      "Confidence Monitoramento 24 Horas",
-    "experience.professional.confidence.role": "Opérateur de systèmes",
-    "experience.professional.confidence.description":
-      "Exploitation et surveillance continue de systèmes d’entreprise en production : suivi des alarmes, caméras, capteurs, dispositifs et défaillances de communication. Assistance aux clients et utilisateurs par téléphone et WhatsApp, avec support N1, diagnostic initial, dépannage, enregistrement, suivi et escalade des incidents.",
-    "experience.professional.confidence.additionalDescription":
-      "Assistance de base sur les postes Windows : identification des problèmes matériels, logiciels et de pilotes, blocages et lenteurs ; vérification et remplacement de claviers, souris et autres périphériques. Vérifications du câblage réseau, de la téléphonie et de la connectivité, avec utilisation d’applications d’entreprise et de requêtes MySQL pour analyser les incidents.",
-    "experience.professional.confidence.skills":
-      "Surveillance des systèmes • Support N1 • Dépannage • Gestion des incidents • Windows • Connectivité • Requêtes MySQL",
     "experience.professional.freelance.organization":
       "Développeur logiciel freelance",
     "experience.professional.freelance.role": "Indépendant",
@@ -457,7 +430,7 @@ export const translations = {
     "technologies.frontend.description":
       "Interfaces modernes et consommation d'APIs",
     "technologies.tools": "Outils et développement",
-    "technologies.ai": "Agents d’IA et LLMs",
+    "technologies.ai": "IA générative",
     "technologies.ai.description":
       "Utilisation professionnelle d’agents d’IA et de LLMs dans le processus de génie logiciel.",
     "technologies.tools.description":

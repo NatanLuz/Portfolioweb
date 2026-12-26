@@ -33,6 +33,7 @@ const technologyCategories = [
     items: [
       { name: "PHP", icon: phpIcon },
       { name: "Laravel", icon: laravelIcon },
+      { name: "Python" },
       { name: "APIs REST", icon: apiIcon },
     ],
   },
