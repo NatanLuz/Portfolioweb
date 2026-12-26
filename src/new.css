@@ -23,7 +23,6 @@ nav div,
 .social,
 .social a,
 footer,
-h3 a,
 .contact-options {
   display: flex;
   align-items: center;
@@ -59,8 +58,6 @@ button:hover,
 summary:hover,
 .social b,
 .social span,
-.more,
-h3 a span,
 .contact-action {
   color: var(--accent);
 }
@@ -135,12 +132,6 @@ h2 {
 h2:after {
   content: "_";
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  align-items: start;
-}
 article {
   padding: 21px;
   background: #111015;
@@ -156,39 +147,12 @@ h3 {
   color: #f2eff7;
   margin: 0;
 }
-.tags {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-  margin-top: 14px;
-}
-.tags span {
-  font: 12px var(--mono);
-  color: #d2baff;
-  padding: 4px 7px;
-  border: 1px solid #57446f;
-  border-radius: 3px;
-}
 article p {
   font-size: 14px;
-  min-height: 4.95em;
 }
 summary,
-.more,
 .contact-action {
   font: 14px/1.6 var(--mono);
-}
-article summary {
-  color: var(--accent);
-  font-size: 13px;
-}
-ul {
-  padding-left: 18px;
-  font-size: 14px;
-}
-.more {
-  display: inline-block;
-  margin-top: 16px;
 }
 .rowTech,
 #trajetoria details,
@@ -216,7 +180,6 @@ footer {
   font: bold 20px var(--mono);
 }
 @media (max-width: 720px) {
-  .grid,
   .rowTech {
     grid-template-columns: 1fr;
   }
@@ -232,9 +195,6 @@ footer {
     gap: 14px;
     font-size: 13px;
   }
-  article p {
-    min-height: 0;
-  }
   .contact-options {
     display: grid;
     grid-template-columns: 1fr;
@@ -246,11 +206,22 @@ footer {
     padding: 5px 0;
   }
 }
-details img,
-details video {
-  width: 100%;
-  display: block;
+.repositories {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
-.grid article {
-  min-height: 100%;
+.repositories li {
+  border-bottom: 1px solid var(--line);
+}
+.repositories a {
+  display: block;
+  padding: 14px 0;
+  color: var(--accent);
+  font: clamp(13px, 2vw, 15px)/1.6 var(--mono);
+}
+.repositories a:hover,
+.repositories a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
