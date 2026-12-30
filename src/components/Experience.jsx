@@ -8,11 +8,6 @@ const professionalExperiences = [
     hasSkills: true,
   },
   {
-    key: "confidence",
-    hasAdditionalDescription: true,
-    hasSkills: true,
-  },
-  {
     key: "freelance",
     hasAdditionalDescription: true,
     projects: [

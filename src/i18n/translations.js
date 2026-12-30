@@ -1,8 +1,8 @@
 export const translations = {
   pt: {
-    "meta.title": "Natan Da Luz | Desenvolvedor de Software Full Stack",
+    "meta.title": "Natan da Luz | Desenvolvedor de Software Backend",
     "meta.description":
-      "Portfólio de Natan Da Luz, Desenvolvedor de Software Full Stack com experiência em PHP, Laravel, React, MySQL, APIs REST e engenharia de software com agentes de IA.",
+      "Portfólio de Natan da Luz: desenvolvimento backend com Python, FastAPI e PostgreSQL, integrações, automação e IA aplicada.",
 
     "header.menu.aria": "Alternar navegação",
     "header.languageSelector.aria": "Selecionar idioma",
@@ -17,10 +17,10 @@ export const translations = {
     "nav.contact": "Contato",
 
     "hero.title": "Natan Da Luz",
-    "hero.role": "Desenvolvedor de Software Fullstack",
-    "hero.stack": "PHP • Laravel • React • MySQL • APIs REST",
+    "hero.role": "Desenvolvedor de Software Backend",
+    "hero.stack": "Python · FastAPI · PostgreSQL · Docker · React",
     "hero.intro":
-      "Desenvolvo aplicações web e soluções de software, atuando do frontend ao backend, com experiência em projetos reais, integração de sistemas e práticas de engenharia de software com agentes de IA.",
+      "Desenvolvo soluções backend e APIs REST, com experiência em regras de negócio, integração de sistemas e projetos reais, utilizando práticas de engenharia de software com agentes de IA.",
     "hero.cta.cv": "Currículo",
     "hero.cta.projects": "Ver Projetos",
     "hero.social.aria": "Perfis profissionais",
@@ -30,7 +30,7 @@ export const translations = {
 
     "about.title": "Sobre Mim",
     "about.intro":
-      "Sou Desenvolvedor de Software Full Stack, com experiência prática na construção de aplicações web, APIs REST e soluções orientadas a regras de negócio.\n\nAtuo com PHP, Laravel, React, JavaScript, MySQL, desenvolvendo interfaces, funcionalidades backend, integrações, autenticação e soluções que conectam frontend e backend.\n\nMinha trajetória inclui projetos para clientes reais, aplicações autorais e desenvolvimento colaborativo de software, com experiência em levantamento de requisitos, modelagem de dados, implementação, testes e manutenção.\n\nTambém possuo experiência profissional em operação e monitoramento de sistemas em produção, suporte técnico, troubleshooting e resolução de incidentes, incluindo atividades relacionadas a hardware, software e conectividade.\n\nUtilizo agentes de inteligência artificial, como Claude Code e OpenAI Codex, em processos de engenharia de software, com direcionamento técnico, revisão de implementações e validação dos resultados.\n\nSou Técnico em Informática para Internet e graduando em Sistemas de Informação pela UNESC.",
+      "Desenvolvedor de software com foco em backend, integração de sistemas e automação. Desenvolvo aplicações e APIs orientadas a regras de negócio, conectando serviços e dados para atender necessidades reais.\n\nMinha trajetória inclui projetos para clientes, aplicações autorais e desenvolvimento colaborativo, com experiência em levantamento de requisitos, modelagem de dados, implementação e manutenção. Utilizo ferramentas de IA aplicada com revisão técnica e validação dos resultados.\n\nSou Técnico em Informática para Internet e graduando em Sistemas de Informação pela UNESC.",
     "about.languages.title": "Idiomas",
     "about.languages.english": "Inglês",
     "about.languages.englishLevel": "Avançado (C1)",
@@ -41,30 +41,21 @@ export const translations = {
     "experience.professional.title": "Experiência Profissional",
     "experience.technologies": "Tecnologias",
     "experience.professional.barbex.organization": "Barbex SaaS",
-    "experience.professional.barbex.role": "Desenvolvedor Full Stack",
-    "experience.professional.barbex.modality": "Projeto colaborativo",
+    "experience.professional.barbex.role": "Desenvolvedor Fullstack",
+    "experience.professional.barbex.modality": "Projeto colaborativo e privado",
     "experience.professional.barbex.description":
       "Participação no desenvolvimento colaborativo de uma plataforma SaaS voltada à gestão de barbearias, com atuação no frontend e backend de aplicações web.",
     "experience.professional.barbex.additionalDescription":
       "Atividades relacionadas à implementação de funcionalidades, integração entre interfaces e APIs REST, desenvolvimento de regras de negócio, versionamento de código com Git e GitHub e colaboração na evolução técnica da plataforma.",
     "experience.professional.barbex.skills":
       "PHP • Laravel • React • JavaScript/TypeScript • APIs REST • Git • GitHub",
-    "experience.professional.confidence.organization":
-      "Confidence Monitoramento 24 Horas",
-    "experience.professional.confidence.role": "Operador de Sistemas",
-    "experience.professional.confidence.description":
-      "Operação e monitoramento contínuo de sistemas corporativos em produção, acompanhando alarmes, câmeras, sensores, dispositivos e falhas de comunicação. Atendimento a clientes e usuários por telefone e WhatsApp, com suporte N1, diagnóstico inicial, troubleshooting, registro, acompanhamento e escalonamento de incidentes.",
-    "experience.professional.confidence.additionalDescription":
-      "Suporte básico a estações Windows: identificação de problemas de hardware, software e drivers, travamentos e lentidão; verificação e substituição de teclados, mouses e outros periféricos. Verificações de cabeamento de rede, telefonia e conectividade, com uso de aplicações corporativas e consultas MySQL para apoiar a análise de ocorrências.",
-    "experience.professional.confidence.skills":
-      "Monitoramento de sistemas • Suporte N1 • Troubleshooting • Gestão de incidentes • Windows • Conectividade • Consultas MySQL",
     "experience.professional.freelance.organization":
       "Desenvolvedor de Software Freelancer",
     "experience.professional.freelance.role": "Autônomo",
     "experience.professional.freelance.description":
       "Desenvolvimento e manutenção de aplicações web para clientes reais, atuando em interfaces e funcionalidades frontend e backend. Implementação de integrações e APIs REST, modelagem de dados, regras de negócio, autenticação e controle de acesso.",
     "experience.professional.freelance.additionalDescription":
-      "Atuação na evolução do PetSystem até a V3 e no desenvolvimento do site institucional da Barbearia Corte Azul T.E.A., traduzindo necessidades de atendimento e gestão em soluções web.",
+      "Atuação no PetSystem até a V3, no site da Barbearia Corte Azul T.E.A. e no Workshift Manager, atendendo necessidades de gestão e organização.",
     "experience.professional.freelance.projects.petSystem.name": "PetSystem",
     "experience.professional.freelance.projects.petSystem.description":
       "Sistema de gestão para petshop e clínica veterinária desenvolvido para um cliente real. Evolução das versões em PHP e MySQL até a V3, com Laravel 12, React, Vite e API REST, incluindo gestão de clientes, pets e agendamentos, autenticação e perfis de acesso.",
@@ -100,7 +91,7 @@ export const translations = {
     "technologies.frontend.description":
       "Interfaces modernas e consumo de APIs",
     "technologies.tools": "Ferramentas e Desenvolvimento",
-    "technologies.ai": "Agentes de IA e LLMs",
+    "technologies.ai": "Inteligência Artificial",
     "technologies.ai.description":
       "Uso profissional de agentes de IA e LLMs no processo de engenharia de software.",
     "technologies.tools.description":
@@ -166,8 +157,6 @@ export const translations = {
 
     "contact.title": "Contato",
     "contact.subtitle": "Vamos conversar?",
-    "contact.description":
-      "Estou disponível para oportunidades e conversas sobre desenvolvimento de software.",
     "contact.email.label": "E-mail",
     "contact.email.copy": "Copiar e-mail",
     "contact.email.copied": "E-mail copiado!",
@@ -176,12 +165,19 @@ export const translations = {
 
     "footer.credit": "Desenvolvido por Natan Da Luz",
     "backToTop.aria": "Voltar ao topo",
+    "nav.label": "Navegação principal",
+    "hero.areas": "Integrações · Automação · IA aplicada",
+    "technologies.cloud": "Cloud",
+    "technologies.cloud.value": "AWS (em estudo)",
+    "technologies.infrastructure": "Infraestrutura",
+    "technologies.tests": "Testes",
+    "technologies.automation": "Automação e integrações",
   },
 
   en: {
-    "meta.title": "Natan Da Luz | Full Stack Software Developer",
+    "meta.title": "Natan da Luz | Backend Software Developer",
     "meta.description":
-      "Portfolio of Natan Da Luz, a Full Stack Software Developer with experience in PHP, Laravel, React, MySQL, REST APIs and software engineering with AI agents.",
+      "Natan da Luz's portfolio: backend development with Python, FastAPI and PostgreSQL, integrations, automation and applied AI.",
 
     "header.menu.aria": "Toggle navigation",
     "header.languageSelector.aria": "Select language",
@@ -196,10 +192,10 @@ export const translations = {
     "nav.contact": "Contact",
 
     "hero.title": "Natan Da Luz",
-    "hero.role": "Fullstack Software Developer",
-    "hero.stack": "PHP • Laravel • React • MySQL • REST APIs",
+    "hero.role": "Backend Software Developer",
+    "hero.stack": "Python · FastAPI · PostgreSQL · Docker · React",
     "hero.intro":
-      "I develop web applications and software solutions, working across frontend and backend, with experience in real-world projects, systems integration, and software engineering practices using AI agents.",
+      "I develop backend solutions and REST APIs, with experience in business logic, systems integration, and real-world projects, using software engineering practices with AI agents.",
     "hero.cta.cv": "CV",
     "hero.cta.projects": "View Projects",
     "hero.social.aria": "Professional profiles",
@@ -209,7 +205,7 @@ export const translations = {
 
     "about.title": "About Me",
     "about.intro":
-      "I am a Full Stack Software Developer with hands-on experience building web applications, REST APIs, and software solutions driven by business rules.\n\nI work with PHP, Laravel, React, JavaScript, and MySQL, developing interfaces, backend features, integrations, authentication, and solutions that connect frontend and backend.\n\nMy background includes projects for real clients, personal applications, and collaborative software development, with experience in requirements gathering, data modeling, implementation, testing, and maintenance.\n\nI also have professional experience operating and monitoring production systems, providing technical support, troubleshooting, and resolving incidents involving hardware, software, and connectivity.\n\nI use AI agents such as Claude Code and OpenAI Codex in software engineering workflows, providing technical direction, reviewing implementations, and validating results.\n\nI hold a technical qualification in Web Development and am pursuing a degree in Information Systems at UNESC.",
+      "Software developer focused on backend development, systems integration and automation. I build applications and APIs around business rules, connecting services and data to address real needs.\n\nMy background includes client projects, personal applications and collaborative development, with experience in requirements gathering, data modeling, implementation and maintenance. I use applied AI tools with technical review and validation of results.\n\nI hold a technical qualification in Web Development and am pursuing a degree in Information Systems at UNESC.",
     "about.languages.title": "Languages",
     "about.languages.english": "English",
     "about.languages.englishLevel": "Advanced (C1)",
@@ -220,30 +216,21 @@ export const translations = {
     "experience.professional.title": "Professional Experience",
     "experience.technologies": "Technologies",
     "experience.professional.barbex.organization": "Barbex SaaS",
-    "experience.professional.barbex.role": "Full Stack Developer",
-    "experience.professional.barbex.modality": "Collaborative project",
+    "experience.professional.barbex.role": "Fullstack Developer",
+    "experience.professional.barbex.modality": "Private collaborative project",
     "experience.professional.barbex.description":
       "Participation in the collaborative development of a SaaS platform for barbershop management, contributing to the frontend and backend of web applications.",
     "experience.professional.barbex.additionalDescription":
       "Work involving feature implementation, integration between interfaces and REST APIs, business logic development, code versioning with Git and GitHub, and collaboration on the platform’s technical evolution.",
     "experience.professional.barbex.skills":
       "PHP • Laravel • React • JavaScript/TypeScript • APIs REST • Git • GitHub",
-    "experience.professional.confidence.organization":
-      "Confidence Monitoramento 24 Horas",
-    "experience.professional.confidence.role": "Systems Operator",
-    "experience.professional.confidence.description":
-      "Operation and continuous monitoring of corporate production systems, tracking alarms, cameras, sensors, devices, and communication failures. Client and user assistance by phone and WhatsApp, including first-line support, initial diagnosis, troubleshooting, incident logging, follow-up, and escalation.",
-    "experience.professional.confidence.additionalDescription":
-      "Basic Windows workstation support: identifying hardware, software, and driver issues, freezes, and slowdowns; checking and replacing keyboards, mice, and other peripherals. Checks of network cabling, telephony, and connectivity, using corporate applications and MySQL queries to support incident analysis.",
-    "experience.professional.confidence.skills":
-      "Systems monitoring • First-line support • Troubleshooting • Incident management • Windows • Connectivity • MySQL queries",
     "experience.professional.freelance.organization":
       "Freelance Software Developer",
     "experience.professional.freelance.role": "Self-employed",
     "experience.professional.freelance.description":
       "Development and maintenance of web applications for real clients, covering frontend interfaces and backend features. Implementation of integrations and REST APIs, data modeling, business rules, authentication, and access control.",
     "experience.professional.freelance.additionalDescription":
-      "Contributions to the evolution of PetSystem through V3 and development of the Barbearia Corte Azul T.E.A. website, translating service and management needs into web solutions.",
+      "Work on PetSystem through V3, the Barbearia Corte Azul T.E.A. website and Workshift Manager, addressing management and organizational needs.",
     "experience.professional.freelance.projects.petSystem.name": "PetSystem",
     "experience.professional.freelance.projects.petSystem.description":
       "A pet shop and veterinary clinic management system developed for a real client. Evolved from PHP and MySQL versions to V3 with Laravel 12, React, Vite, and a REST API, including client, pet, and appointment management, authentication, and access roles.",
@@ -278,7 +265,7 @@ export const translations = {
     "technologies.frontend.description":
       "Modern interfaces and API consumption",
     "technologies.tools": "Tools and Development",
-    "technologies.ai": "AI Agents and LLMs",
+    "technologies.ai": "Artificial intelligence",
     "technologies.ai.description":
       "Professional use of AI agents and LLMs in the software engineering process.",
     "technologies.tools.description":
@@ -344,8 +331,6 @@ export const translations = {
 
     "contact.title": "Contact",
     "contact.subtitle": "Let's talk?",
-    "contact.description":
-      "I am available for opportunities and conversations about software development.",
     "contact.email.label": "Email",
     "contact.email.copy": "Copy email",
     "contact.email.copied": "Email copied!",
@@ -354,12 +339,19 @@ export const translations = {
 
     "footer.credit": "Portfolio developed and created by Natan Da Luz",
     "backToTop.aria": "Back to top",
+    "nav.label": "Main navigation",
+    "hero.areas": "Integrations · Automation · Applied AI",
+    "technologies.cloud": "Cloud",
+    "technologies.cloud.value": "AWS (learning)",
+    "technologies.infrastructure": "Infrastructure",
+    "technologies.tests": "Testing",
+    "technologies.automation": "Automation and integrations",
   },
 
   fr: {
-    "meta.title": "Natan Da Luz | Développeur logiciel Full Stack",
+    "meta.title": "Natan da Luz | Développeur logiciel backend",
     "meta.description":
-      "Portfolio de Natan Da Luz, développeur logiciel Full Stack avec une expérience en PHP, Laravel, React, MySQL, API REST et génie logiciel avec des agents d’IA.",
+      "Portfolio de Natan da Luz : développement backend avec Python, FastAPI et PostgreSQL, intégrations, automatisation et IA appliquée.",
 
     "header.menu.aria": "Afficher ou masquer la navigation",
     "header.languageSelector.aria": "Sélectionner la langue",
@@ -374,10 +366,10 @@ export const translations = {
     "nav.contact": "Contact",
 
     "hero.title": "Natan Da Luz",
-    "hero.role": "Développeur logiciel Fullstack",
-    "hero.stack": "PHP • Laravel • React • MySQL • API REST",
+    "hero.role": "Développeur logiciel backend",
+    "hero.stack": "Python · FastAPI · PostgreSQL · Docker · React",
     "hero.intro":
-      "Je développe des applications web et des solutions logicielles, du frontend au backend, avec une expérience de projets réels, de l’intégration de systèmes et des pratiques de génie logiciel avec des agents d’IA.",
+      "Je développe des solutions backend et des API REST, avec une expérience des règles métier, de l’intégration de systèmes et de projets réels, en utilisant des pratiques de génie logiciel avec des agents d’IA.",
     "hero.cta.cv": "CV",
     "hero.cta.projects": "Voir les projets",
     "hero.social.aria": "Profils professionnels",
@@ -387,7 +379,7 @@ export const translations = {
 
     "about.title": "À Propos de Moi",
     "about.intro":
-      "Je suis développeur logiciel Full Stack, avec une expérience pratique dans la création d’applications web, d’API REST et de solutions répondant aux règles métier.\n\nJe travaille avec PHP, Laravel, React, JavaScript, et MySQL pour développer des interfaces, des fonctionnalités backend, des intégrations, des mécanismes d’authentification et des solutions reliant le frontend au backend.\n\nMon parcours comprend des projets pour des clients réels, des applications personnelles et du développement logiciel collaboratif, avec une expérience en recueil des besoins, modélisation des données, implémentation, tests et maintenance.\n\nJe possède également une expérience professionnelle dans l’exploitation et la surveillance de systèmes en production, l’assistance technique, le diagnostic et la résolution d’incidents liés au matériel, aux logiciels et à la connectivité.\n\nJ’utilise des agents d’intelligence artificielle, comme Claude Code et OpenAI Codex, dans les processus de génie logiciel, en assurant l’orientation technique, la revue des implémentations et la validation des résultats.\n\nJe suis titulaire d’un diplôme technique en informatique pour le développement web et je poursuis des études en systèmes d’information à l’UNESC.",
+      "Développeur logiciel spécialisé dans le backend, l’intégration de systèmes et l’automatisation. Je crée des applications et des API répondant aux règles métier, en reliant services et données à des besoins concrets.\n\nMon parcours comprend des projets clients, des applications personnelles et du développement collaboratif, avec une expérience en recueil des besoins, modélisation des données, implémentation et maintenance. J’utilise des outils d’IA appliquée avec une revue technique et une validation des résultats.\n\nJe suis titulaire d’un diplôme technique en informatique pour le développement web et je poursuis des études en systèmes d’information à l’UNESC.",
     "about.languages.title": "Langues",
     "about.languages.english": "Anglais",
     "about.languages.englishLevel": "Avancé (C1)",
@@ -399,29 +391,20 @@ export const translations = {
     "experience.technologies": "Technologies",
     "experience.professional.barbex.organization": "Barbex SaaS",
     "experience.professional.barbex.role": "Développeur Full Stack",
-    "experience.professional.barbex.modality": "Projet collaboratif",
+    "experience.professional.barbex.modality": "Projet collaboratif privé",
     "experience.professional.barbex.description":
       "Participation au développement collaboratif d’une plateforme SaaS de gestion de salons de coiffure, avec une contribution au frontend et au backend d’applications web.",
     "experience.professional.barbex.additionalDescription":
       "Activités liées à l’implémentation de fonctionnalités, à l’intégration entre les interfaces et les API REST, au développement de règles métier, au versionnement du code avec Git et GitHub et à la collaboration à l’évolution technique de la plateforme.",
     "experience.professional.barbex.skills":
       "PHP • Laravel • React • JavaScript/TypeScript • APIs REST • Git • GitHub",
-    "experience.professional.confidence.organization":
-      "Confidence Monitoramento 24 Horas",
-    "experience.professional.confidence.role": "Opérateur de systèmes",
-    "experience.professional.confidence.description":
-      "Exploitation et surveillance continue de systèmes d’entreprise en production : suivi des alarmes, caméras, capteurs, dispositifs et défaillances de communication. Assistance aux clients et utilisateurs par téléphone et WhatsApp, avec support N1, diagnostic initial, dépannage, enregistrement, suivi et escalade des incidents.",
-    "experience.professional.confidence.additionalDescription":
-      "Assistance de base sur les postes Windows : identification des problèmes matériels, logiciels et de pilotes, blocages et lenteurs ; vérification et remplacement de claviers, souris et autres périphériques. Vérifications du câblage réseau, de la téléphonie et de la connectivité, avec utilisation d’applications d’entreprise et de requêtes MySQL pour analyser les incidents.",
-    "experience.professional.confidence.skills":
-      "Surveillance des systèmes • Support N1 • Dépannage • Gestion des incidents • Windows • Connectivité • Requêtes MySQL",
     "experience.professional.freelance.organization":
       "Développeur logiciel freelance",
     "experience.professional.freelance.role": "Indépendant",
     "experience.professional.freelance.description":
       "Développement et maintenance d’applications web pour des clients réels, des interfaces frontend aux fonctionnalités backend. Implémentation d’intégrations et d’API REST, modélisation des données, règles métier, authentification et contrôle d’accès.",
     "experience.professional.freelance.additionalDescription":
-      "Participation à l’évolution de PetSystem jusqu’à la V3 et développement du site de Barbearia Corte Azul T.E.A., en traduisant les besoins d’accueil et de gestion en solutions web.",
+      "Participation à PetSystem jusqu’à la V3, au site de Barbearia Corte Azul T.E.A. et à Workshift Manager, pour répondre à des besoins de gestion et d’organisation.",
     "experience.professional.freelance.projects.petSystem.name": "PetSystem",
     "experience.professional.freelance.projects.petSystem.description":
       "Système de gestion d’animalerie et de clinique vétérinaire développé pour un client réel. Évolution des versions PHP et MySQL jusqu’à la V3 avec Laravel 12, React, Vite et une API REST, incluant la gestion des clients, animaux et rendez-vous, l’authentification et les rôles d’accès.",
@@ -457,7 +440,7 @@ export const translations = {
     "technologies.frontend.description":
       "Interfaces modernes et consommation d'APIs",
     "technologies.tools": "Outils et développement",
-    "technologies.ai": "Agents d’IA et LLMs",
+    "technologies.ai": "Intelligence artificielle",
     "technologies.ai.description":
       "Utilisation professionnelle d’agents d’IA et de LLMs dans le processus de génie logiciel.",
     "technologies.tools.description":
@@ -524,8 +507,6 @@ export const translations = {
 
     "contact.title": "Contact",
     "contact.subtitle": "Échangeons !",
-    "contact.description":
-      "Je suis disponible pour des opportunités et des échanges autour du développement logiciel.",
     "contact.email.label": "E-mail",
     "contact.email.copy": "Copier l'e-mail",
     "contact.email.copied": "E-mail copié !",
@@ -534,5 +515,12 @@ export const translations = {
 
     "footer.credit": "Portfolio développé et créé par Natan Da Luz",
     "backToTop.aria": "Retour en haut",
+    "nav.label": "Navigation principale",
+    "hero.areas": "Intégrations · Automatisation · IA appliquée",
+    "technologies.cloud": "Cloud",
+    "technologies.cloud.value": "AWS (en cours d’apprentissage)",
+    "technologies.infrastructure": "Infrastructure",
+    "technologies.tests": "Tests",
+    "technologies.automation": "Automatisation et intégrations",
   },
 }
