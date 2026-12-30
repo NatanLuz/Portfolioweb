@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "./hooks/useTranslation";
 import LanguageProvider from "./contexts/LanguageContext.jsx";
 import Contact from "./components/Contact";
@@ -16,9 +16,11 @@ const sections = {
   contato: "contact",
 };
 const projects = [
+  { name: "Workshift Manager", repo: "WorkshiftManager", tags: ["Python", "SQLite", "Tkinter", "Pandas", "OpenPyXL"], pt: "Aplicação para gestão de jornadas e escalas de trabalho.", en: "An application for managing work schedules and shifts.", fr: "Application de gestion des horaires et des plannings de travail." },
   {
     name: "PetSystem V3",
     repo: "Petsystemv3",
+    descriptionKey: "projects.petSystemV3.description",
     tags: ["Laravel", "React", "MySQL", "Sanctum"],
     pt: "Gestão de agenda e atendimentos veterinários com acessos separados para recepção, veterinários e administração.",
     en: "Veterinary appointments and visits with separate access for receptionists, vets and administrators.",
@@ -27,6 +29,7 @@ const projects = [
   {
     name: "Meu Saldo Certo",
     repo: "meu-saldo-certo",
+    descriptionKey: "projects.balance.description",
     tags: ["PHP", "Laravel", "MySQL", "Chart.js"],
     pt: "Painel de finanças pessoais para comparar receitas e despesas por período e acompanhar o saldo.",
     en: "A personal finance dashboard for comparing income and expenses over time and tracking the balance.",
@@ -43,6 +46,8 @@ const projects = [
   {
     name: "Corte Azul T.E.A.",
     repo: "ProjetoCorteAzulTea",
+    descriptionKey: "projects.corteAzul.description",
+    website: "https://projeto-corte-azul-tea.vercel.app/",
     tags: ["HTML", "CSS", "JavaScript"],
     pt: "Site de uma barbearia inclusiva com ficha em cinco etapas para as famílias informarem necessidades antes da visita.",
     en: "An inclusive barbershop website with a five-step form for families to share individual needs before a visit.",
@@ -66,16 +71,30 @@ const projects = [
   },
 ];
 
+const projectLabels = {
+  pt: { details: "Ver projeto", technologies: "Tecnologias", description: "Descrição", github: "Ver no GitHub", website: "Visitar site", close: "Fechar detalhes do projeto" },
+  en: { details: "View project", technologies: "Technologies", description: "Description", github: "View on GitHub", website: "Visit website", close: "Close project details" },
+  fr: { details: "Voir le projet", technologies: "Technologies", description: "Description", github: "Voir sur GitHub", website: "Visiter le site", close: "Fermer les détails du projet" },
+};
+
 function Page() {
+  const [selectedProject, setSelectedProject] = useState(null);
+  const dialogRef = useRef(null);
   useEffect(() => {
     const id = window.location.hash.slice(1);
     if (Object.hasOwn(sections, id))
       document.getElementById(id)?.scrollIntoView();
   }, []);
   const { language, changeLanguage, supportedLanguages, t } = useTranslation();
+  const labels = projectLabels[language];
+
+  const openProject = (project) => {
+    setSelectedProject(project);
+    dialogRef.current.showModal();
+  };
   return (
     <main id="inicio">
-      <nav>
+      <nav aria-label={t("nav.label")}>
         <div>
           {Object.entries(sections).map(([id, key]) => (
             <a key={id} href={"#" + id}>
@@ -99,6 +118,7 @@ function Page() {
         <h1>Natan da Luz</h1>
         <p>{t("hero.role")}</p>
         <small>{t("hero.stack")}</small>
+        <p className="hero-areas">{t("hero.areas")}</p>
         <div className="social">
           <a href={github}>
             <img alt="" src={githubIcon} />
@@ -119,22 +139,7 @@ function Page() {
           {projects.map((project) => (
             <li key={project.repo}>
               <h3>
-                <a href={github + "/" + project.repo}>
-                  {project.name}
-                  <svg
-                    viewBox="0 0 24 24"
-                    width="16"
-                    height="16"
-                    aria-hidden="true"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.7"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M14 4h6v6m0-6L10 14m0-9H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5" />
-                  </svg>
-                </a>
+                {project.name}
               </h3>
               <div className="project-tags">
                 {project.tags.map((tag) => (
@@ -142,17 +147,53 @@ function Page() {
                 ))}
               </div>
               <p>{project[language]}</p>
+              <div className="repository-actions">
+                <button type="button" onClick={() => openProject(project)}>
+                  {labels.details}
+                </button>
+                <a href={github + "/" + project.repo} target="_blank" rel="noopener noreferrer">
+                  {labels.github} ↗
+                </a>
+              </div>
             </li>
           ))}
         </ul>
+        <dialog
+          ref={dialogRef}
+          className="project-dialog"
+          aria-labelledby="project-dialog-title"
+          onClose={() => setSelectedProject(null)}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) event.currentTarget.close();
+          }}
+        >
+          {selectedProject && (
+            <div className="project-dialog-content">
+              <button className="project-dialog-close" type="button" aria-label={labels.close} onClick={() => dialogRef.current.close()}>×</button>
+              <h3 id="project-dialog-title">{selectedProject.name}</h3>
+              <h4>{labels.technologies}</h4>
+              <div className="project-tags">
+                {selectedProject.tags.map((tag) => <span key={tag}>{tag}</span>)}
+              </div>
+              <h4>{labels.description}</h4>
+              <p>{selectedProject.descriptionKey ? t(selectedProject.descriptionKey) : selectedProject[language]}</p>
+              <a className="project-dialog-link" href={github + "/" + selectedProject.repo} target="_blank" rel="noopener noreferrer">{labels.github} ↗</a>
+              {selectedProject.website && <a className="project-website-link" href={selectedProject.website} target="_blank" rel="noopener noreferrer">{labels.website} ↗</a>}
+            </div>
+          )}
+        </dialog>
       </section>
       <section id="tecnologias">
         <h2>{t("nav.technologies")}</h2>
         {Object.entries({
-          backend: "PHP · Laravel · Python · APIs REST",
+          backend: "Python · FastAPI · APIs REST",
           frontend: "React",
-          databases: "MySQL · SQLite",
-          tools: "Git · GitHub · Postman",
+          databases: "PostgreSQL",
+          infrastructure: "Docker · Linux",
+          cloud: t("technologies.cloud.value"),
+          tests: "Pytest",
+          tools: "Git · GitHub",
+          automation: "n8n · Webhooks",
           ai: "LLMs · AI Agents · Claude Code · OpenAI Codex",
         }).map(([k, v]) => (
           <div className="rowTech" key={k}>
@@ -165,12 +206,11 @@ function Page() {
         <h2>{t("about.title")}</h2>
         {t("about.intro")
           .split("\n\n")
-          .filter((_, i) => [0, 2, 4].includes(i))
           .map((s) => (
             <p key={s}>{s}</p>
           ))}
         <p>
-          {t("about.languages.english")} · {t("about.languages.englishLevel")}
+          {t("about.languages.english")} · {t("about.languages.englishLevel")} / {t("about.languages.french")} · {t("about.languages.frenchLevel")}
         </p>
       </section>
       <section id="trajetoria">
@@ -181,6 +221,7 @@ function Page() {
             <details key={k}>
               <summary>
                 {t(prefix + "organization")} · {t(prefix + "role")}
+                {k === "barbex" && <> · {t(prefix + "modality")}</>}
               </summary>
               <p>{t(prefix + "description")}</p>
               {k !== "dufrio" && <p>{t(prefix + "additionalDescription")}</p>}

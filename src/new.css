@@ -32,7 +32,7 @@ footer,
 }
 nav,
 footer {
-  padding: 20px 0;
+  padding: 16px 0;
   color: #b9b3c4;
   font: 13px var(--mono);
 }
@@ -71,7 +71,7 @@ button[aria-pressed="true"] {
 }
 header {
   text-align: center;
-  padding: 48px 0 68px;
+  padding: 34px 0 44px;
   font-family: var(--mono);
 }
 h1 {
@@ -119,7 +119,7 @@ small {
   font-size: 19px;
 }
 section {
-  margin-bottom: 60px;
+  margin-bottom: 42px;
   scroll-margin-top: 22px;
 }
 h2 {
@@ -158,7 +158,7 @@ summary,
 #trajetoria details,
 footer {
   border-top: 1px solid var(--line);
-  padding: 14px 0;
+  padding: 11px 0;
 }
 .rowTech {
   display: grid;
@@ -189,7 +189,7 @@ footer {
     gap: 12px;
   }
   header {
-    padding: 24px 0 48px;
+    padding: 24px 0 36px;
   }
   .social {
     gap: 14px;
@@ -217,7 +217,7 @@ footer {
 }
 .repositories li {
   position: relative;
-  padding: 17px;
+  padding: 15px;
   background: #100f13;
   border: 1px solid #3b304b;
   border-radius: 3px;
@@ -228,21 +228,74 @@ footer {
 .repositories h3 {
   font: 700 15px/1.45 var(--mono);
 }
-.repositories a {
+.repository-actions {
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 16px;
+  font: 600 12px/1.5 var(--mono);
 }
-.repositories a:after {
-  content: "";
+.repository-actions button,
+.repository-actions a {
+  padding: 0;
+  color: var(--accent);
+}
+.repository-actions button:hover,
+.repository-actions a:hover,
+.project-dialog-link:hover,
+.project-website-link:hover {
+  text-decoration: underline;
+}
+.project-dialog {
+  width: min(660px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 0;
+  color: #c8c5cf;
+  background: #100f13;
+  border: 1px solid #8d72b8;
+  border-radius: 6px;
+}
+.project-dialog::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+.project-dialog-content {
+  position: relative;
+  padding: 32px;
+}
+.project-dialog h3 {
+  padding-right: 36px;
+  font-size: 21px;
+}
+.project-dialog h4 {
+  margin: 28px 0 10px;
+  color: var(--accent);
+  font: 700 12px var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.project-dialog p {
+  font: 14px/1.8 var(--mono);
+}
+.project-dialog-close {
   position: absolute;
-  inset: 0;
+  top: 20px;
+  right: 24px;
+  font-size: 26px;
+  line-height: 1;
 }
-.repositories svg {
-  flex: none;
-  color: #aaa3b4;
-  margin-top: 2px;
+.project-dialog-link {
+  display: block;
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--accent);
+  font: 600 14px var(--mono);
+}
+.project-website-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--accent);
+  font: 600 14px var(--mono);
 }
 .project-tags {
   display: flex;
@@ -266,4 +319,22 @@ footer {
   .repositories {
     grid-template-columns: 1fr;
   }
+}
+
+header .hero-areas {
+  margin-top: 8px;
+  color: #aaa4b5;
+  font-size: 13px;
+}
+.repositories li {
+  display: flex;
+  flex-direction: column;
+}
+.repository-actions {
+  margin-top: auto;
+  padding-top: 16px;
+}
+@media (max-width: 720px) {
+  section { margin-bottom: 36px; }
+  .rowTech { gap: 3px; }
 }
