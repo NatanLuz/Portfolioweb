@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "./hooks/useTranslation";
 import LanguageProvider from "./contexts/LanguageContext.jsx";
 import Contact from "./components/Contact";
-import cv from "../CurriculoNatanDaLuzCandido.pdf";
 import githubIcon from "./marks/github.svg";
 import "./new.css";
 
@@ -126,10 +125,6 @@ function Page() {
           </a>
           <a href="https://www.linkedin.com/in/natandaluz/">
             <b aria-hidden="true">in</b>LinkedIn
-          </a>
-          <a download href={cv}>
-            <span aria-hidden="true">↓</span>
-            {t("hero.cta.cv")}
           </a>
         </div>
       </header>
