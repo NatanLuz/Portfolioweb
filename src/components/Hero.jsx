@@ -1,4 +1,3 @@
-import resumeUrl from '../../CurriculoNatanDaLuzCandido.pdf'
 import heroImage from '../../img/Fotoperfil.jpg'
 import { useTranslation } from '../hooks/useTranslation.js'
 import { useTypewriter } from '../hooks/useTypewriter.js'
@@ -34,16 +33,6 @@ function Hero() {
               {t('hero.cta.projects')}
             </a>
 
-            <a
-              href={resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-cta-secondary cv-download-btn"
-              download
-            >
-              <i className="fas fa-download me-2" aria-hidden="true" />
-              <span>{t('hero.cta.cv')}</span>
-            </a>
           </div>
 
           <nav className="hero-social-links" aria-label={t('hero.social.aria')}>
