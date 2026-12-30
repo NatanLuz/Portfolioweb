@@ -91,7 +91,7 @@ export const translations = {
     "technologies.frontend.description":
       "Interfaces modernas e consumo de APIs",
     "technologies.tools": "Ferramentas e Desenvolvimento",
-    "technologies.ai": "Inteligência artificial",
+    "technologies.ai": "Inteligência Artificial",
     "technologies.ai.description":
       "Uso profissional de agentes de IA e LLMs no processo de engenharia de software.",
     "technologies.tools.description":

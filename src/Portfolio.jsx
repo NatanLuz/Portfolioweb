@@ -186,13 +186,11 @@ function Page() {
       <section id="tecnologias">
         <h2>{t("nav.technologies")}</h2>
         {Object.entries({
-          backend: "Python · FastAPI · APIs REST",
+          backend: "Python · FastAPI · APIs REST · Docker",
           frontend: "React",
           databases: "PostgreSQL",
-          infrastructure: "Docker · Linux",
           cloud: t("technologies.cloud.value"),
-          tests: "Pytest",
-          tools: "Git · GitHub",
+          tools: "Git · GitHub · Linux",
           automation: "n8n · Webhooks",
           ai: "LLMs · AI Agents · Claude Code · OpenAI Codex",
         }).map(([k, v]) => (

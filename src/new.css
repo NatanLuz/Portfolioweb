@@ -36,8 +36,24 @@ footer {
   color: #b9b3c4;
   font: 13px var(--mono);
 }
+nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+nav div:first-child {
+  grid-column: 2;
+  justify-content: center;
+}
 nav div:last-child {
+  grid-column: 3;
+  justify-self: end;
   gap: 2px;
+}
+@media (max-width: 850px) {
+  nav {
+    display: flex;
+    justify-content: center;
+  }
 }
 a,
 button,
