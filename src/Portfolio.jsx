@@ -182,7 +182,6 @@ function Page() {
         <h2>{t("nav.technologies")}</h2>
         {Object.entries({
           backend: "Python · FastAPI · APIs REST · Docker",
-          frontend: "React",
           databases: "PostgreSQL",
           cloud: t("technologies.cloud.value"),
           tools: "Git · GitHub · Linux",

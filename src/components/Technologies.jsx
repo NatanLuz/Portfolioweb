@@ -4,7 +4,6 @@ import githubIcon from "../../img/githubazul.svg";
 import laravelIcon from "../../img/laravel.svg";
 import mysqlIcon from "../../img/mysql.svg";
 import phpIcon from "../../img/php.svg";
-import reactIcon from "../../img/react.svg";
 import { useTranslation } from "../hooks/useTranslation.js";
 
 function TechnologyItem({ icon, fontAwesomeIcon, name, alt, delay }) {
@@ -24,10 +23,6 @@ function TechnologyItem({ icon, fontAwesomeIcon, name, alt, delay }) {
 }
 
 const technologyCategories = [
-  {
-    key: "frontend",
-    items: [{ name: "React", icon: reactIcon }],
-  },
   {
     key: "backend",
     items: [
