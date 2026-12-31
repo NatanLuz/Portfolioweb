@@ -185,7 +185,6 @@ function Page() {
           databases: "PostgreSQL",
           cloud: t("technologies.cloud.value"),
           tools: "Git · GitHub · Linux",
-          automation: "n8n · Webhooks",
           ai: "LLMs · AI Agents · Claude Code · OpenAI Codex",
         }).map(([k, v]) => (
           <div className="rowTech" key={k}>
